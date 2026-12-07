@@ -21,7 +21,7 @@ One goal: take care of 100% of your day-to-day digital needs. A personal AI Part
 <img src="assets/orb-conversation.gif" width="300" alt="The Partner&#39;s orb in a short spoken exchange: it says hello, asks what to be called, is named Nova, says what it is for and says goodbye, with captions underneath">
 </p>
 
-<sub>The Partner&#39;s orb in a short spoken exchange, with captions. This is the app&#39;s own orb code playing a scripted sample conversation, not a recording of a live call. Shown here without sound: <a href="assets/orb-conversation.mp4">watch it with sound</a> (the voices are generated).</sub>
+<sub>The Partner&#39;s orb in a short spoken exchange, with captions. This is the app&#39;s own orb code playing a scripted sample conversation, not a recording of a live call. Shown here without sound: <a href="https://github.com/HamiltonInnovations/HamiltonInnovations/raw/main/assets/orb-conversation.mp4">download the video with sound</a> (the voices are generated).</sub>
 
 TypeScript core, Rust engines and desktop shell, SwiftUI clients, SQLite. About 2,500 merged pull requests. The main branch accepts a change only after a required check passes on a self-hosted fleet of eight CI runners.
 
