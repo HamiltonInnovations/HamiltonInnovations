@@ -5,7 +5,7 @@ I build personal AI systems that run on your own hardware.
 ### Bionic Partner
 *2020 to now · private · [bionicpartner.ai](https://bionicpartner.ai)*
 
-A personal AI Partner hosted on your own computer, with one interface across Mac, iPhone, Apple Watch and CarPlay. Long-term memory you can correct and redact, live voice, owner-set rules and approvals, and post-quantum encryption.
+One goal: take care of 100% of your day-to-day digital needs. A personal AI Partner hosted on your own computer, with one interface across Mac, iPhone, Apple Watch and CarPlay. Long-term memory you can correct and redact, live voice, owner-set rules and approvals, and post-quantum encryption.
 
 TypeScript core, Rust engines and desktop shell, SwiftUI clients, SQLite. About 2,500 merged pull requests, each gated by a required check on a self-hosted fleet of eight CI runners.
 
