@@ -1,3 +1,5 @@
+<img src="assets/logo.png" width="72" align="right" alt="Bionic Partner logo">
+
 # Jesse Hamilton · Hamilton Innovations
 
 I build personal AI systems that run on your own hardware.
@@ -6,6 +8,14 @@ I build personal AI systems that run on your own hardware.
 *2020 to now · private · [bionicpartner.ai](https://bionicpartner.ai)*
 
 One goal: take care of 100% of your day-to-day digital needs. A personal AI Partner hosted on your own computer, with one interface across Mac, iPhone, Apple Watch and CarPlay. Long-term memory you can correct and redact, live voice, owner-set rules and approvals, and post-quantum encryption.
+
+<p>
+<img src="assets/chat-computer.jpg" height="300" alt="Chat on the computer: the Partner asks for a yes before adding a calendar event that invites someone">
+<img src="assets/chat-iphone.jpg" height="300" alt="The same conversation on iPhone">
+<img src="assets/chat-watch.jpg" height="170" alt="The Partner on Apple Watch">
+</p>
+
+<sub>One conversation on the computer, iPhone and Apple Watch. These are the interface designs the app is built to, shown with invented sample data.</sub>
 
 TypeScript core, Rust engines and desktop shell, SwiftUI clients, SQLite. About 2,500 merged pull requests. The main branch accepts a change only after a required check passes on a self-hosted fleet of eight CI runners.
 
